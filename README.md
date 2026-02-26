@@ -1,6 +1,6 @@
 # Text Emotion Analysis
 
-A Flask-based web application that uses Deep Learning (LSTM neural network) to analyze emotions in text. The model can classify text into 5 emotion categories: Neutral, Happy, Sad, Love, and Anger.
+A Flask-based web application that uses Deep Learning (LSTM neural network) to analyze emotions in text. The model can classify text into 5 emotion categories: Neutral, Happy, Sad, Love and Anger.
 
 ## Features
 
