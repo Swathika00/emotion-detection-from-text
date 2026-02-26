@@ -8,6 +8,7 @@ A Flask-based web application that uses Deep Learning (LSTM neural network) to a
 - 📊 Confidence scores and probability distribution for all emotions
 - 🌐 Clean and responsive web interface
 - 🔥 Deep Learning model (LSTM) for accurate predictions
+- 👌 Multi-Class Emotion Classification
 
 ## Quick Start
 
