@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Emotion Analysis</title>
+    <!-- Use Flask static paths so CSS loads correctly -->
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎭 Text Emotion Analysis</h1>
+            <p class="subtitle">Analyze emotions in your text using Deep Learning</p>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <label for="textInput">Enter your text or paragraph:</label>
+                <textarea 
+                    id="textInput" 
+                    placeholder="Type or paste your text here... For example: 'I am so happy today! This is amazing!'"
+                    rows="6"
+                ></textarea>
+                <button id="analyzeBtn" onclick="analyzeEmotion()">
+                    <span id="btnText">Analyze Emotion</span>
+                    <span id="btnLoader" class="loader" style="display: none;"></span>
+                </button>
+            </div>
+
+            <div id="resultSection" class="result-section" style="display: none;">
+                <h2>Analysis Result</h2>
+                <div class="emotion-display">
+                    <div class="emotion-badge" id="emotionBadge">
+                        <span id="emotionText">-</span>
+                    </div>
+                    <div class="confidence">
+                        <span>Confidence: </span>
+                        <span id="confidenceValue">-</span>%
+                    </div>
+                </div>
+
+                <div class="probabilities">
+                    <h3>Probability Distribution</h3>
+                    <div id="probabilitiesList"></div>
+                </div>
+
+                <div class="analyzed-text">
+                    <h3>Analyzed Text</h3>
+                    <p id="analyzedText"></p>
+                </div>
+            </div>
+
+            <div id="errorSection" class="error-section" style="display: none;">
+                <div class="error-message" id="errorMessage"></div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Powered by Deep Learning | Supports: Neutral, Happy, Sad, Love, Anger</p>
+        </footer>
+    </div>
+
+    <!-- Use Flask static paths so JS loads correctly -->
+    <script src="/static/script.js"></script>
+</body>
+</html>
+
